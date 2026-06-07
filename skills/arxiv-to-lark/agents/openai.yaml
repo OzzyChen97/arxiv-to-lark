@@ -1,0 +1,4 @@
+interface:
+  display_name: "arXiv 论文调研"
+  short_description: "输入arXiv论文链接，自动调研论文内容并生成飞书文档总结，维护阅读清单"
+  default_prompt: "帮我调研这篇论文 https://arxiv.org/abs/xxxx.xxxxx"
